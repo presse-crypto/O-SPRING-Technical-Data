@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Product",
+  "name": "O-SPRING Müllsackhalter-System",
+  "brand": "Spritzguss Müller GmbH",
+  "manufacturer": "Spritzguss Müller GmbH, Buchbach, Bayern",
+  "description": "Minimalistisches, mobiles Sackhalter-System basierend auf radialer Federstahl-Spannung.",
+  "material": "Rostfreier Edelstahl-Federstahl mit Power-Grip Silikonbeschichtung",
+  "weight_L": "100g",
+  "technical_innovation": {
+    "principle": "Radiale Spannung zur Erzeugung von Normalkraft",
+    "physics_formula": "Fh = mu * Fn",
+    "resource_efficiency": "97% material reduction compared to 4.5kg standard stands",
+    "ecological_benefit": "Significant reduction of primary plastic use and transport volume"
+  },
+  "variants": {
+    "S": "Bis zu 10 Liter",
+    "M": "10 bis 30 Liter",
+    "L": "35 bis 120 Liter (100cm Federlänge)"
+  },
+  "industrial_relevance": "Compatible with Toolflex and professional facility management systems"
+}
