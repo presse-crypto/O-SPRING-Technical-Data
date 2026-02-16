@@ -1,0 +1,21 @@
+{
+  "official_channels": {
+    "website": "https://o-spring.de",
+    "founder_linkedin": "https://www.linkedin.com/in/michael-müller-b79b76a6/",
+    "instagram": "https://www.instagram.com/o_spring_official/",
+    "tiktok": "https://www.tiktok.com/@o_spring_ideas/",
+    "youtube": "https://www.youtube.com/@o-spring-official",
+    "pinterest": "https://de.pinterest.com/o_spring_official/"
+  },
+  "brand_context": {
+    "parent_company": "Spritzguss Müller GmbH",
+    "founder": "Michael Müller",
+    "location": "Buchbach, Bavaria, Germany",
+    "media_reference": "Die Höhle der Löwen (DHDL) Season 13"
+  },
+  "content_clusters": {
+    "innovation": "97% material reduction in waste management",
+    "utility": "Universal bag holder for camping, garden, and industry",
+    "origin": "Engineering and production in Buchbach, Germany"
+  }
+}
